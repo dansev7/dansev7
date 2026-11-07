@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=150&section=header&text=Daniel%20Ayele&fontSize=50&fontAlignY=35&animation=fadeIn&fontColor=ffffff" alt="Daniel Ayele" />
 </div>
 
-## Hi, I'm Daniel 👋
+## Hi, I'm Daniel.A 👋
 
 Full-stack developer based in Addis Ababa, Ethiopia. I build web and mobile applications
 with React, Node.js, ASP.NET Core, and React Native, and I'm currently focused on healthcare software.
