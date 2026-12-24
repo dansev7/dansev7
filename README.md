@@ -7,7 +7,7 @@
 Full-stack developer based in Addis Ababa, Ethiopia. I build web and mobile applications
 with React, Node.js, ASP.NET Core, and React Native, and I'm currently focused on healthcare software.
 
-- 🏥 Building an **EMR / Hospital Information Management System** for a local hospital
+- 🏥 Building an **EMR / Hospital Information Management System(HIMS)** for a local hospital
 - 📚 Currently learning **Generative AI & AWS on Coursera**
 - 🎓 B.Sc. Computer Science, University of Gondar (2024)
 - 💼 Open to full-time roles and freelance projects
